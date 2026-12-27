@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="UTF-8">
+  <title>Placeholder</title>
+
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="./assets/css/style1.css">
+  <link rel="stylesheet" href="./assets/css/download-footer.css">
+  <script>console.log("[🚀] Style Sheet Loaded");</script>
+
+  <!-- Icon  -->
+  <link rel="icon" href="./assets/icons/tab/icon-new.png" sizes="any">
+  <script>console.log("[🚀] Icon Loaded");</script>
+</head>
+<body>
+
+  <header class="top-box">
+    <div id="name"></div>
+  </header>
+
+  <main class="layout-main">
+    <section id="time-screen" class="box-time-content"></section>
+    <nav class="nav-box">
+      <h3>Navigation</h3>
+      <a href="https://example.com">Download</a>
+    </nav>
+  </main>
+
+  <script src="./assets/js/names.js"></script>
+  <script>
+    // Die Überschrift
+    document.getElementById("name").textContent = names[5];
+    // Der Name des Tabs
+    document.title = names[5];
+    console.log("[🚀] Title Loaded");
+  </script>
+
+  <div id="footer-output">
+    <div id="footer-download"></div>
+  </div>
+  <script src="./assets/js/footer2.js"></script>
+  <script>
+    document.getElementById("footer-output").insertAdjacentHTML("afterbegin", footers[0]);
+    console.log("[🚀] Footer Loaded");
+  </script>
+
+  <script src="./assets/js/footer-download.js"></script>
+  <script>
+    document.getElementById("footer-download").innerHTML = footer_download;
+    console.log("[🚀] Footer Download Button Loaded");
+  </script>
+
+</body>
+</html>
