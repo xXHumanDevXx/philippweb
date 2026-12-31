@@ -1,6 +1,6 @@
-The following Folders GitHub Copilot (you) isnt allowed to read or edit. If you want to edit this folders you need to ask for permission in the current chat the user is working in.
+GitHub Copilot (you) is not permitted to read or edit the following folders/files. If you need to modify these, you must request permission within the current chat session:
 1. assets/downloads
 2. vercel.json
 3. assets/icons
 
-Unteranderem, wenn du irgendwelche Files editierst musst du den Code 2-3mal auf bugs überprüfen dabei sollst du auch auf Code abhängigkeiten achten.
+Furthermore, whenever you edit any files, you must check the code for bugs 2–3 times, paying close attention to code dependencies.
